@@ -14,7 +14,7 @@ desktop.ini
 ~*
 ~$*
 *.bak
-
+*.zip
 
 # Environment
 .env
