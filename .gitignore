@@ -14,3 +14,5 @@ desktop.ini
 ~$*
 *.bak
 *.zip
+config.bat
+node_modules
