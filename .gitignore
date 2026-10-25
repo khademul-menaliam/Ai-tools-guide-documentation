@@ -14,6 +14,7 @@ desktop.ini
 ~$*
 *.bak
 *.zip
+node_modules
 
 
 # Environment
